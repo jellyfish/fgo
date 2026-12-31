@@ -1,0 +1,1790 @@
+/* ==========================================================================
+   FindGuys.online — Authentic 2006 MySpace Styling
+   ========================================================================== */
+
+:root {
+  --ms-navy: #003399;
+  --ms-navy-dark: #002366;
+  --ms-blue-mid: #6699CC;
+  --ms-blue-light: #B1D0F0;
+  --ms-blue-pale: #D5E8FB;
+  --ms-orange-bar: #FFCC99;
+  --ms-orange-text: #FF6600;
+  --ms-orange-border: #FF9933;
+  --ms-peach-left: #F9D6B4;
+  --ms-peach-right: #FFEEDB;
+  --ms-bg: #E5E5E5;
+  --ms-white: #FFFFFF;
+  --ms-text: #111111;
+  --ms-muted: #555555;
+  --ms-link: #003399;
+  --ms-link-hover: #CC0000;
+  --ms-border: #999999;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  margin: 0;
+  padding: 0;
+  overflow-y: scroll;
+  scrollbar-gutter: stable;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--ms-bg);
+  background-image: radial-gradient(#d8d8d8 1px, transparent 1px);
+  background-size: 16px 16px;
+  color: var(--ms-text);
+  font-family: Verdana, Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  line-height: 1.45;
+  overflow-x: hidden;
+}
+
+a {
+  color: var(--ms-link);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  color: var(--ms-link-hover);
+  text-decoration: underline;
+}
+
+img {
+  border: 0;
+  display: block;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Main Centered 2006 Container */
+#page-wrap {
+  width: min(860px, 100%);
+  margin: 0 auto 24px auto;
+  background: var(--ms-white);
+  border-left: 1px solid #BBBBBB;
+  border-right: 1px solid #BBBBBB;
+  border-bottom: 1px solid #BBBBBB;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.home-grid > *,
+.profile-grid > *,
+.mail-layout > *,
+.browse-grid > *,
+.cool-guys-grid > *,
+.top8-grid > * {
+  min-width: 0;
+}
+
+/* ==========================================================================
+   Header & Navigation
+   ========================================================================== */
+#ms-header {
+  background: var(--ms-navy);
+  color: #FFFFFF;
+}
+
+.ms-header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  flex-wrap: wrap;
+}
+
+.ms-logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.ms-logo:hover {
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.ms-logo-text {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.6px;
+}
+
+.ms-logo-dot {
+  color: #99CCFF;
+  font-weight: 700;
+}
+
+.ms-logo-sub {
+  font-size: 10px;
+  font-weight: normal;
+  color: #CCE0FF;
+  border-left: 1px solid #4477CC;
+  padding-left: 7px;
+  margin-left: 2px;
+}
+
+.ms-header-search form {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.search-radio-group {
+  font-size: 10px;
+  color: #DCEBFF;
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.search-radio-group label {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+
+#global-search-input {
+  width: 175px;
+  padding: 2px 5px;
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 11px;
+  border: 1px solid #001B55;
+  background: #FFFFFF;
+}
+
+.ms-header-util {
+  font-size: 10px;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ms-header-util a {
+  color: #FFCC66;
+  font-weight: bold;
+}
+
+.ms-header-util a:hover {
+  color: #FFFFFF;
+}
+
+/* Secondary Light Blue Bar */
+#ms-nav {
+  background: var(--ms-blue-mid);
+  border-top: 1px solid #99BBEE;
+  border-bottom: 1px solid #336699;
+  padding: 5px 10px;
+}
+
+#ms-nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+
+#ms-nav a {
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 2px 4px;
+}
+
+#ms-nav a:hover,
+#ms-nav a.active {
+  color: #002266;
+  background: #DDEEFF;
+  text-decoration: none;
+}
+
+#ms-nav .sep {
+  color: #336699;
+  font-size: 11px;
+}
+
+.unread-badge {
+  display: inline-block;
+  background: #FF3300;
+  color: #FFFFFF;
+  font-size: 9px;
+  padding: 0 4px;
+  border-radius: 2px;
+  margin-left: 2px;
+  vertical-align: middle;
+}
+
+#ms-subbar {
+  background: #F4F7FC;
+  border-bottom: 1px solid #C5D7EE;
+  padding: 5px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 10px;
+  color: #334466;
+  flex-wrap: wrap;
+}
+
+.online-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: #00AA00;
+  border: 1px solid #006600;
+  border-radius: 50%;
+  margin-right: 3px;
+  vertical-align: middle;
+  animation: msBlink 1.4s infinite;
+}
+
+@keyframes msBlink {
+  0%, 60% { opacity: 1; }
+  75% { opacity: 0.25; }
+  100% { opacity: 1; }
+}
+
+/* ==========================================================================
+   Buttons & Inputs (Classic Retro Form Controls)
+   ========================================================================== */
+.ms-btn,
+.ms-btn-small,
+.ms-btn-orange {
+  font-family: Verdana, Arial, sans-serif;
+  font-weight: bold;
+  cursor: pointer;
+  border: 1px solid #336699;
+  background: linear-gradient(to bottom, #FFFFFF, #D8E6F7);
+  color: #003399;
+  padding: 4px 10px;
+  font-size: 11px;
+}
+
+.ms-btn:hover,
+.ms-btn-small:hover {
+  background: linear-gradient(to bottom, #EAF2FC, #C2D9F2);
+  color: #001B55;
+}
+
+.ms-btn-small {
+  padding: 2px 7px;
+  font-size: 10px;
+}
+
+.ms-btn-orange {
+  border-color: #CC5500;
+  background: linear-gradient(to bottom, #FFBB66, #FF7700);
+  color: #FFFFFF;
+  text-shadow: 0 1px 0 #AA4400;
+}
+
+.ms-btn-orange:hover {
+  background: linear-gradient(to bottom, #FFCC77, #FF6600);
+  color: #FFFFFF;
+}
+
+.ms-btn-green {
+  font-family: Verdana, Arial, sans-serif;
+  font-weight: bold;
+  cursor: pointer;
+  border: 1px solid #227722;
+  background: linear-gradient(to bottom, #77CC66, #339933);
+  color: #FFFFFF;
+  padding: 4px 10px;
+  font-size: 11px;
+}
+
+.ms-btn-green:hover {
+  background: linear-gradient(to bottom, #88DD77, #228822);
+}
+
+input[type="text"],
+input[type="number"],
+input[type="url"],
+select,
+textarea {
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 11px;
+  border: 1px solid #7F9DB9;
+  padding: 3px 5px;
+  color: #111111;
+  background: #FFFFFF;
+}
+
+/* ==========================================================================
+   Main Content Area & Boxes
+   ========================================================================== */
+#app-root {
+  padding: 14px;
+  min-height: 560px;
+}
+
+.loading-box {
+  text-align: center;
+  padding: 60px 20px;
+  color: #666666;
+  font-weight: bold;
+}
+
+/* Classic MySpace Box Modules */
+.ms-box {
+  border: 1px solid var(--ms-blue-mid);
+  background: #FFFFFF;
+  margin-bottom: 14px;
+}
+
+.ms-box-header {
+  background: var(--ms-blue-mid);
+  color: #FFFFFF;
+  font-weight: bold;
+  font-size: 12px;
+  padding: 4px 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ms-box-header a {
+  color: #FFFFFF;
+  font-size: 10px;
+  text-decoration: underline;
+}
+
+.ms-box-body {
+  padding: 8px 10px;
+}
+
+.ms-box-orange {
+  border: 1px solid var(--ms-orange-border);
+  background: #FFFFFF;
+  margin-bottom: 14px;
+}
+
+.ms-box-orange .ms-box-header {
+  background: var(--ms-orange-bar);
+  color: var(--ms-orange-text);
+  border-bottom: 1px solid #FFBB77;
+}
+
+.ms-box-orange .ms-box-header a {
+  color: #CC3300;
+}
+
+/* ==========================================================================
+   Fake 2006 Banner Ad
+   ========================================================================== */
+.retro-ad-banner {
+  border: 1px solid #666666;
+  background: linear-gradient(90deg, #001F5C 0%, #0044AA 55%, #FF6600 100%);
+  color: #FFFFFF;
+  padding: 7px 12px;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.retro-ad-banner:hover {
+  filter: brightness(1.06);
+}
+
+.retro-ad-tag {
+  font-size: 9px;
+  background: #FFCC00;
+  color: #000000;
+  font-weight: bold;
+  padding: 1px 4px;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.retro-ad-copy {
+  font-size: 12px;
+  font-weight: bold;
+  flex: 1;
+}
+
+.retro-ad-copy span {
+  font-weight: normal;
+  font-size: 11px;
+  color: #FFEEDD;
+}
+
+.retro-ad-cta {
+  background: #FFFF00;
+  color: #CC0000;
+  border: 2px outset #FFFFFF;
+  font-weight: bold;
+  font-size: 10px;
+  padding: 3px 8px;
+  flex-shrink: 0;
+  text-transform: uppercase;
+}
+
+/* ==========================================================================
+   Home / Landing Page Layout
+   ========================================================================== */
+.home-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 14px;
+  align-items: start;
+}
+
+.home-welcome-banner {
+  border: 2px solid var(--ms-navy);
+  background: linear-gradient(to bottom, #EEF5FF, #FFFFFF);
+  padding: 10px 12px;
+  margin-bottom: 14px;
+}
+
+.home-welcome-banner h1 {
+  margin: 0 0 6px 0;
+  font-size: 16px;
+  color: var(--ms-navy);
+}
+
+.home-welcome-banner p {
+  margin: 0 0 7px 0;
+  color: #222222;
+}
+
+.home-cta-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.member-panel-top {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.member-panel-thumb {
+  width: 78px;
+  height: 78px;
+  object-fit: cover;
+  border: 1px solid #6699CC;
+  background: #EEEEEE;
+  flex-shrink: 0;
+}
+
+.member-quick-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px 8px;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dotted #CCCCCC;
+  font-size: 10px;
+}
+
+/* Cool New Guys Strip */
+.cool-guys-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.guy-mini-card {
+  text-align: center;
+  padding: 4px;
+  border: 1px solid transparent;
+  background: #FAFAFA;
+}
+
+.guy-mini-card:hover {
+  border-color: var(--ms-blue-mid);
+  background: #F0F7FF;
+}
+
+.guy-mini-card .guy-mini-name {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 11px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.guy-mini-photo-wrap {
+  position: relative;
+  width: 96px;
+  height: 96px;
+  margin: 0 auto 4px auto;
+  border: 1px solid #888888;
+  background: #E0E0E0;
+  overflow: hidden;
+}
+
+.guy-mini-photo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.guy-mini-meta {
+  font-size: 10px;
+  color: #555555;
+  line-height: 1.3;
+}
+
+.guy-mini-tagline {
+  font-size: 9.5px;
+  color: #777777;
+  font-style: italic;
+  margin-top: 2px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Featured Guy Spotlight */
+.featured-guy-card {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.featured-guy-photo {
+  width: 95px;
+  height: 95px;
+  object-fit: cover;
+  border: 1px solid #6699CC;
+  flex-shrink: 0;
+}
+
+.featured-guy-quote {
+  background: #FFF9EE;
+  border-left: 3px solid var(--ms-orange-text);
+  padding: 4px 6px;
+  margin: 5px 0;
+  font-style: italic;
+  color: #333333;
+}
+
+/* Events List on Home & Events Page */
+.event-row {
+  border-bottom: 1px dotted #CCCCCC;
+  padding: 8px 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.event-row:first-child {
+  padding-top: 2px;
+}
+
+.event-row:last-child {
+  border-bottom: none;
+  padding-bottom: 2px;
+}
+
+.event-date-pill {
+  background: var(--ms-navy);
+  color: #FFFFFF;
+  text-align: center;
+  width: 48px;
+  flex-shrink: 0;
+  border: 1px solid #001B55;
+  padding: 3px 2px;
+}
+
+.event-date-pill .month {
+  display: block;
+  font-size: 9px;
+  text-transform: uppercase;
+  background: #FF6600;
+  color: #FFFFFF;
+  margin: -3px -2px 2px -2px;
+  padding: 1px 0;
+}
+
+.event-date-pill .day {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.event-info {
+  flex: 1;
+}
+
+.event-title {
+  font-size: 12px;
+  font-weight: bold;
+  color: var(--ms-navy);
+  margin: 0 0 2px 0;
+}
+
+.event-meta {
+  font-size: 10px;
+  color: #555555;
+  margin-bottom: 3px;
+}
+
+.event-desc {
+  margin: 0 0 4px 0;
+  color: #222222;
+}
+
+.event-vibe-tag {
+  display: inline-block;
+  background: #EEF4FC;
+  border: 1px solid #B1D0F0;
+  color: #003399;
+  font-size: 9px;
+  padding: 1px 5px;
+  margin-right: 4px;
+}
+
+.event-rsvp-col {
+  text-align: right;
+  flex-shrink: 0;
+  min-width: 105px;
+}
+
+.event-attendee-count {
+  font-size: 10px;
+  color: #444444;
+  margin-top: 4px;
+}
+
+/* ==========================================================================
+   Authentic 2006 MySpace Profile Page
+   ========================================================================== */
+.profile-wrap {
+  padding: 4px 0;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.profile-name-heading {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0 0 8px 0;
+  color: #000000;
+  word-break: break-word;
+}
+
+.profile-top-card {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.profile-main-photo-wrap {
+  width: 150px;
+  height: 150px;
+  border: 1px solid #666666;
+  background: #E0E0E0;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.profile-main-photo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-basic-info {
+  flex: 1;
+  font-size: 11px;
+}
+
+.profile-headline {
+  font-style: italic;
+  margin-bottom: 8px;
+  color: #222222;
+}
+
+.profile-online-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin: 6px 0;
+  padding: 2px 6px;
+  background: #FFF9E6;
+  border: 1px solid #FF9900;
+  color: #CC3300;
+  font-weight: bold;
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+.profile-last-login {
+  font-size: 10px;
+  color: #444444;
+  margin-top: 4px;
+}
+
+.profile-mood-line {
+  font-size: 11px;
+  margin-bottom: 10px;
+  padding: 4px 6px;
+  background: #F6F9FD;
+  border: 1px dotted #99BBDD;
+}
+
+/* Contacting [Name] 2x4 Grid */
+.contact-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid var(--ms-blue-mid);
+  margin-bottom: 12px;
+}
+
+.contact-table th {
+  background: var(--ms-blue-mid);
+  color: #FFFFFF;
+  text-align: left;
+  padding: 4px 8px;
+  font-size: 11px;
+}
+
+.contact-table td {
+  width: 50%;
+  padding: 5px 6px;
+  font-size: 10px;
+  background: #FFFFFF;
+  border-top: 1px solid #E6EFF8;
+}
+
+.contact-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  color: var(--ms-navy);
+  font-weight: bold;
+}
+
+.contact-action:hover {
+  color: #CC0000;
+  text-decoration: underline;
+}
+
+.contact-action.active-state {
+  color: #007700;
+}
+
+/* MySpace URL Box */
+.ms-url-box {
+  border: 1px solid var(--ms-blue-mid);
+  padding: 5px 8px;
+  margin-bottom: 12px;
+  background: #FFFFFF;
+  font-size: 10px;
+  word-break: break-all;
+}
+
+.ms-url-box strong {
+  display: block;
+  margin-bottom: 2px;
+}
+
+/* Classic Profile Song Player */
+.ms-audio-player {
+  border: 2px solid #444444;
+  background: linear-gradient(to bottom, #666666, #2B2B2B);
+  color: #FFFFFF;
+  padding: 7px 8px;
+  margin-bottom: 12px;
+  font-family: Arial, sans-serif;
+}
+
+.ms-audio-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ms-audio-play-btn {
+  width: 28px;
+  height: 28px;
+  border: 1px solid #AAAAAA;
+  background: linear-gradient(to bottom, #EEEEEE, #999999);
+  color: #111111;
+  font-weight: bold;
+  font-size: 12px;
+  cursor: pointer;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ms-audio-play-btn:hover {
+  background: #FFFFFF;
+}
+
+.ms-audio-screen {
+  flex: 1;
+  background: #102010;
+  border: 1px inset #666666;
+  padding: 3px 6px;
+  color: #66FF66;
+  font-family: "Courier New", monospace;
+  font-size: 10px;
+  overflow: hidden;
+}
+
+.ms-audio-track {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: bold;
+}
+
+.ms-audio-artist {
+  color: #AAFFAA;
+  font-size: 9px;
+}
+
+.ms-audio-bars {
+  display: flex;
+  gap: 2px;
+  height: 10px;
+  align-items: flex-end;
+  margin-top: 4px;
+}
+
+.ms-audio-bars span {
+  flex: 1;
+  background: #33AA33;
+  height: 2px;
+  transition: height 0.15s;
+}
+
+.ms-audio-player.playing .ms-audio-bars span:nth-child(odd) {
+  animation: eqBounce 0.45s infinite alternate;
+}
+
+.ms-audio-player.playing .ms-audio-bars span:nth-child(even) {
+  animation: eqBounce 0.6s infinite alternate-reverse;
+}
+
+@keyframes eqBounce {
+  0% { height: 2px; }
+  100% { height: 10px; }
+}
+
+/* Classic Interests & Details Blue Tables */
+.ms-detail-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid var(--ms-blue-mid);
+  margin-bottom: 12px;
+  font-size: 11px;
+}
+
+.ms-detail-table th {
+  background: var(--ms-blue-mid);
+  color: #FFFFFF;
+  text-align: left;
+  padding: 4px 8px;
+  font-size: 11px;
+}
+
+.ms-detail-table td {
+  padding: 5px 6px;
+  vertical-align: top;
+  border: 2px solid #FFFFFF;
+}
+
+.ms-detail-table td.label-cell {
+  width: 34%;
+  background: var(--ms-blue-light);
+  color: #336699;
+  font-weight: bold;
+  font-size: 10px;
+}
+
+.ms-detail-table td.val-cell {
+  background: var(--ms-blue-pale);
+  color: #111111;
+  font-size: 10.5px;
+}
+
+/* Right Column: Extended Network Banner */
+.extended-network-box {
+  border: 2px solid #000000;
+  text-align: center;
+  padding: 16px 10px;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 14px;
+  background: #FFFFFF;
+}
+
+.ms-section-bar {
+  background: var(--ms-orange-bar);
+  color: var(--ms-orange-text);
+  font-weight: bold;
+  font-size: 12px;
+  padding: 4px 8px;
+  margin-bottom: 8px;
+}
+
+.blurb-block {
+  margin-bottom: 14px;
+  padding: 0 6px;
+}
+
+.blurb-subhead {
+  color: var(--ms-orange-text);
+  font-weight: bold;
+  margin: 0 0 4px 0;
+  font-size: 11px;
+}
+
+.blurb-text {
+  margin: 0 0 10px 0;
+  white-space: pre-line;
+}
+
+/* Top 8 Friend Space */
+.friends-count-line {
+  font-weight: bold;
+  margin: 0 0 10px 6px;
+  font-size: 11px;
+}
+
+.friends-count-line span {
+  color: #CC0000;
+}
+
+.top8-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 0 4px 12px 4px;
+}
+
+.top8-item {
+  text-align: center;
+}
+
+.top8-item a.top8-name {
+  display: block;
+  font-size: 10.5px;
+  margin-bottom: 3px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.top8-photo-wrap {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 3px auto;
+  border: 1px solid #6699CC;
+  background: #E0E0E0;
+  overflow: hidden;
+  position: relative;
+}
+
+.top8-photo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.top8-remove-btn {
+  margin-top: 2px;
+  font-size: 9px;
+  color: #CC0000;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0;
+}
+
+/* Comments Wall */
+.comments-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+.comments-table td.comment-author {
+  width: 130px;
+  background: var(--ms-peach-left);
+  text-align: center;
+  vertical-align: top;
+  padding: 8px 6px;
+}
+
+.comments-table td.comment-body {
+  background: var(--ms-peach-right);
+  vertical-align: top;
+  padding: 8px 10px;
+}
+
+.comment-avatar {
+  width: 76px;
+  height: 76px;
+  object-fit: cover;
+  border: 1px solid #CC8844;
+  margin: 4px auto 2px auto;
+}
+
+.comment-date {
+  font-weight: bold;
+  font-size: 10px;
+  color: #333333;
+  margin-bottom: 5px;
+}
+
+.comment-form-box {
+  background: #FFF6EB;
+  border: 1px solid var(--ms-orange-border);
+  padding: 8px 10px;
+  margin-top: 8px;
+}
+
+.comment-form-box textarea {
+  width: 100%;
+  min-height: 62px;
+  margin: 5px 0;
+}
+
+.glitter-bar {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+
+.glitter-chip {
+  font-size: 10px;
+  background: #FFFFFF;
+  border: 1px solid #CC9966;
+  padding: 1px 5px;
+  cursor: pointer;
+  color: #663300;
+}
+
+.glitter-chip:hover {
+  background: #FFE4C4;
+}
+
+/* ==========================================================================
+   Browse Directory Page
+   ========================================================================== */
+.browse-filters {
+  background: #EFF5FC;
+  border: 1px solid var(--ms-blue-mid);
+  padding: 10px;
+  margin-bottom: 12px;
+  display: grid;
+  grid-template-columns: 1.6fr 1.2fr 0.9fr 1.1fr auto auto;
+  gap: 8px;
+  align-items: end;
+}
+
+.filter-field label.inline-check {
+  margin: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.filter-field label {
+  display: block;
+  font-size: 10px;
+  font-weight: bold;
+  color: var(--ms-navy);
+  margin-bottom: 2px;
+}
+
+.filter-field input,
+.filter-field select {
+  width: 100%;
+}
+
+.browse-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.browse-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.browse-card {
+  border: 1px solid #C5D7EE;
+  background: #FFFFFF;
+  padding: 7px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.browse-card:hover {
+  border-color: var(--ms-navy);
+  background: #F7FBFF;
+}
+
+.browse-card.is-user-card {
+  border: 2px solid #FF6600;
+  background: #FFFBF4;
+}
+
+.browse-photo-wrap {
+  width: 120px;
+  height: 120px;
+  margin: 4px auto 6px auto;
+  border: 1px solid #888888;
+  background: #E5E5E5;
+  position: relative;
+  overflow: hidden;
+}
+
+.browse-photo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pagination-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+
+.page-btn {
+  border: 1px solid #6699CC;
+  background: #FFFFFF;
+  color: var(--ms-navy);
+  padding: 3px 7px;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.page-btn.active {
+  background: var(--ms-navy);
+  color: #FFFFFF;
+}
+
+.page-btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+/* ==========================================================================
+   Bulletins & Mail Center
+   ========================================================================== */
+.ms-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11px;
+}
+
+.ms-table th {
+  background: var(--ms-blue-mid);
+  color: #FFFFFF;
+  text-align: left;
+  padding: 5px 8px;
+  border: 1px solid #5588BB;
+}
+
+.ms-table td {
+  padding: 6px 8px;
+  border-bottom: 1px solid #DDE7F2;
+  vertical-align: top;
+}
+
+.ms-table tr:nth-child(even) td {
+  background: #F7FAFE;
+}
+
+.ms-table tr.unread-row td {
+  background: #FFF6E5;
+  font-weight: bold;
+}
+
+/* ==========================================================================
+   Threaded Chat / Modern-Meets-2006 Mail Center
+   ========================================================================== */
+.chat-layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 12px;
+  align-items: stretch;
+}
+
+.chat-sidebar-box {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0;
+  max-height: 560px;
+}
+
+.chat-thread-list {
+  overflow-y: auto;
+  flex: 1;
+}
+
+.chat-thread-item {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 8px;
+  border-bottom: 1px solid #DDE7F2;
+  cursor: pointer;
+  background: #FFFFFF;
+  text-decoration: none;
+  color: #111111;
+  border-left: 3px solid transparent;
+}
+
+.chat-thread-item:hover {
+  background: #F4F9FF;
+  text-decoration: none;
+  color: #111111;
+}
+
+.chat-thread-item.active {
+  background: #E2F0FF;
+  border-left-color: var(--ms-navy);
+}
+
+.chat-thread-item.has-unread {
+  background: #FFF8EC;
+}
+
+.chat-thread-item.active.has-unread {
+  background: #E2F0FF;
+}
+
+.chat-thread-avatar {
+  width: 38px;
+  height: 38px;
+  object-fit: cover;
+  border: 1px solid #6699CC;
+  flex-shrink: 0;
+}
+
+.chat-thread-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.chat-thread-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+}
+
+.chat-thread-name {
+  font-weight: bold;
+  color: var(--ms-navy);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.chat-thread-preview {
+  font-size: 10px;
+  color: #555555;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-top: 2px;
+}
+
+.chat-pane-box {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0;
+  height: 560px;
+}
+
+.chat-partner-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 10px;
+  background: #F4F8FD;
+  border-bottom: 1px solid #B1D0F0;
+}
+
+.chat-partner-left {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+.chat-partner-avatar {
+  width: 42px;
+  height: 42px;
+  object-fit: cover;
+  border: 1px solid #6699CC;
+  flex-shrink: 0;
+}
+
+.chat-feed {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px;
+  background: #F8FBFF;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.chat-msg-row {
+  display: flex;
+  gap: 8px;
+  align-items: flex-end;
+  max-width: 84%;
+}
+
+.chat-msg-row.incoming {
+  align-self: flex-start;
+}
+
+.chat-msg-row.outgoing {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+
+.chat-msg-avatar {
+  width: 30px;
+  height: 30px;
+  object-fit: cover;
+  border: 1px solid #88AACC;
+  flex-shrink: 0;
+}
+
+.chat-bubble {
+  padding: 7px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  line-height: 1.45;
+  white-space: pre-line;
+  word-break: break-word;
+}
+
+.chat-msg-row.incoming .chat-bubble {
+  background: #FFF6EB;
+  border: 1px solid #FFBB77;
+  color: #111111;
+  border-bottom-left-radius: 1px;
+}
+
+.chat-msg-row.outgoing .chat-bubble {
+  background: #D5E8FB;
+  border: 1px solid #6699CC;
+  color: #001B44;
+  border-bottom-right-radius: 1px;
+}
+
+.chat-meta {
+  font-size: 9.5px;
+  color: #666666;
+  margin-top: 3px;
+}
+
+.chat-msg-row.outgoing .chat-meta {
+  text-align: right;
+}
+
+.chat-typing {
+  align-self: flex-start;
+  font-size: 10px;
+  font-style: italic;
+  color: #556688;
+  padding: 4px 8px;
+  background: #EEF4FC;
+  border: 1px dotted #99BBDD;
+  border-radius: 4px;
+}
+
+.chat-composer {
+  display: flex;
+  gap: 8px;
+  align-items: flex-end;
+  padding: 8px 10px;
+  border-top: 1px solid #B1D0F0;
+  background: #EFF5FC;
+}
+
+.chat-composer textarea {
+  flex: 1;
+  resize: none;
+  min-height: 38px;
+  max-height: 90px;
+  padding: 6px 8px;
+  font-size: 11px;
+  border: 1px solid #6699CC;
+}
+
+.chat-empty-state {
+  text-align: center;
+  margin: auto;
+  color: #556677;
+  padding: 24px;
+}
+
+/* ==========================================================================
+   Create / Edit Profile Builder
+   ========================================================================== */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 14px;
+}
+
+.form-field {
+  margin-bottom: 8px;
+}
+
+.form-field.full-width {
+  grid-column: 1 / -1;
+}
+
+.form-field label {
+  display: block;
+  font-weight: bold;
+  color: var(--ms-navy);
+  margin-bottom: 3px;
+  font-size: 11px;
+}
+
+.form-field input[type="text"],
+.form-field input[type="number"],
+.form-field input[type="url"],
+.form-field select,
+.form-field textarea {
+  width: 100%;
+}
+
+.photo-picker-preview {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  background: #F5F9FE;
+  border: 1px solid #B1D0F0;
+  padding: 8px;
+}
+
+.photo-picker-preview img {
+  width: 84px;
+  height: 84px;
+  object-fit: cover;
+  border: 1px solid #6699CC;
+}
+
+.stock-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 6px;
+  max-height: 280px;
+  overflow-y: auto;
+  padding: 4px;
+  border: 1px solid #CCCCCC;
+  background: #F8F8F8;
+}
+
+.stock-gallery-grid img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.stock-gallery-grid img:hover,
+.stock-gallery-grid img.selected {
+  border-color: #FF6600;
+}
+
+/* ==========================================================================
+   Subtle 2006 Digicam Photo Treatments (for visual variety across 1,000 guys)
+   ========================================================================== */
+.cam-flip img {
+  transform: scaleX(-1);
+}
+
+.cam-warm img {
+  filter: sepia(18%) contrast(1.05) saturate(1.12);
+}
+
+.cam-flash img {
+  filter: brightness(1.07) contrast(1.12) saturate(0.92);
+}
+
+.cam-cool img {
+  filter: hue-rotate(-8deg) contrast(1.04) brightness(0.98);
+}
+
+.cam-bw img {
+  filter: grayscale(85%) contrast(1.15);
+}
+
+.cam-vintage img {
+  filter: sepia(28%) contrast(0.96) brightness(1.02);
+}
+
+.cam-stamp::after {
+  content: "'06 08 19";
+  position: absolute;
+  right: 4px;
+  bottom: 3px;
+  font-family: "Courier New", monospace;
+  font-size: 9px;
+  font-weight: bold;
+  color: #FF7722;
+  text-shadow: 1px 1px 0 #000000;
+  pointer-events: none;
+  opacity: 0.85;
+}
+
+/* ==========================================================================
+   Optional Custom MySpace Profile Themes (Pimp-My-Profile!)
+   ========================================================================== */
+.profile-theme-emo {
+  background: #141414;
+  color: #EEEEEE;
+  padding: 12px;
+  border: 2px solid #990022;
+}
+.profile-theme-emo .profile-name-heading,
+.profile-theme-emo .profile-headline,
+.profile-theme-emo .profile-last-login,
+.profile-theme-emo .blurb-text { color: #F0F0F0; }
+.profile-theme-emo a { color: #FF5577; }
+.profile-theme-emo .extended-network-box { background: #220008; border-color: #FF2255; color: #FFFFFF; }
+.profile-theme-emo .ms-section-bar { background: #66001A; color: #FFCCDD; }
+.profile-theme-emo .ms-detail-table th,
+.profile-theme-emo .contact-table th { background: #66001A; }
+.profile-theme-emo .ms-detail-table td.label-cell { background: #330011; color: #FF88AA; }
+.profile-theme-emo .ms-detail-table td.val-cell { background: #222222; color: #EEEEEE; }
+.profile-theme-emo .contact-table td,
+.profile-theme-emo .ms-url-box,
+.profile-theme-emo .profile-mood-line { background: #1E1E1E; color: #EEEEEE; border-color: #66001A; }
+.profile-theme-emo .comments-table td.comment-author { background: #330011; color: #FFFFFF; }
+.profile-theme-emo .comments-table td.comment-body { background: #242424; color: #EEEEEE; }
+
+.profile-theme-gold {
+  background: #FFFDF0;
+  padding: 12px;
+  border: 2px ridge #CC9900;
+}
+.profile-theme-gold .ms-section-bar,
+.profile-theme-gold .ms-detail-table th,
+.profile-theme-gold .contact-table th { background: #B8860B; color: #FFFFFF; }
+.profile-theme-gold .ms-detail-table td.label-cell { background: #F5E6B3; color: #664400; }
+.profile-theme-gold .ms-detail-table td.val-cell { background: #FFF9E0; }
+
+.profile-theme-camo {
+  background: #F1F3EA;
+  padding: 12px;
+  border: 2px solid #4A5D23;
+}
+.profile-theme-camo .ms-section-bar,
+.profile-theme-camo .ms-detail-table th,
+.profile-theme-camo .contact-table th { background: #4A5D23; color: #FFFFFF; }
+.profile-theme-camo .ms-detail-table td.label-cell { background: #CFD8B8; color: #2D3B12; }
+.profile-theme-camo .ms-detail-table td.val-cell { background: #E7ECE0; }
+
+.profile-theme-matrix {
+  background: #050E05;
+  color: #33FF33;
+  padding: 12px;
+  border: 2px solid #00AA00;
+  font-family: "Courier New", monospace;
+}
+.profile-theme-matrix .profile-name-heading,
+.profile-theme-matrix .profile-headline,
+.profile-theme-matrix .blurb-text { color: #66FF66; }
+.profile-theme-matrix a { color: #99FF99; }
+.profile-theme-matrix .extended-network-box { background: #001A00; border-color: #00FF00; color: #66FF66; }
+.profile-theme-matrix .ms-section-bar,
+.profile-theme-matrix .ms-detail-table th,
+.profile-theme-matrix .contact-table th { background: #004400; color: #AAFFAA; }
+.profile-theme-matrix .ms-detail-table td.label-cell { background: #002200; color: #55FF55; }
+.profile-theme-matrix .ms-detail-table td.val-cell,
+.profile-theme-matrix .contact-table td,
+.profile-theme-matrix .ms-url-box,
+.profile-theme-matrix .profile-mood-line,
+.profile-theme-matrix .comments-table td.comment-author,
+.profile-theme-matrix .comments-table td.comment-body { background: #0A180A; color: #66FF66; border-color: #005500; }
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+#ms-footer {
+  border-top: 1px solid #CCCCCC;
+  background: #F4F4F4;
+  padding: 12px 14px;
+  text-align: center;
+  font-size: 10px;
+  color: #555555;
+}
+
+.footer-links {
+  margin-bottom: 6px;
+}
+
+.footer-links a {
+  margin: 0 4px;
+  font-weight: normal;
+}
+
+/* ==========================================================================
+   Modal & Toast
+   ========================================================================== */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 16px;
+}
+
+.ms-modal {
+  width: 100%;
+  max-width: 500px;
+  background: #FFFFFF;
+  border: 2px solid var(--ms-navy);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+}
+
+.ms-modal-header {
+  background: var(--ms-navy);
+  color: #FFFFFF;
+  padding: 6px 10px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ms-modal-close {
+  background: #CC0000;
+  color: #FFFFFF;
+  border: 1px solid #FFFFFF;
+  font-weight: bold;
+  font-size: 10px;
+  cursor: pointer;
+  padding: 1px 6px;
+}
+
+.ms-modal-body {
+  padding: 12px;
+  max-height: 78vh;
+  overflow-y: auto;
+}
+
+.ms-toast {
+  position: fixed;
+  bottom: 18px;
+  right: 18px;
+  background: var(--ms-navy);
+  color: #FFFFFF;
+  border: 2px solid #FFCC66;
+  padding: 8px 14px;
+  font-weight: bold;
+  font-size: 11px;
+  z-index: 1100;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* ==========================================================================
+   Responsive Adjustments (keeps desktop 2006 boxed look, usable on mobile)
+   ========================================================================== */
+@media (max-width: 760px) {
+  .home-grid,
+  .profile-grid,
+  .chat-layout,
+  .form-grid,
+  .browse-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .chat-sidebar-box {
+    max-height: 220px;
+  }
+
+  .chat-pane-box {
+    height: 460px;
+  }
+
+  .cool-guys-grid,
+  .browse-grid,
+  .top8-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .retro-ad-banner {
+    flex-direction: column;
+    text-align: center;
+  }
+}

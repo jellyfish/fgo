@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FindGuys.online — A Place For Guys</title>
+  <meta name="description" content="Making adult male friends shouldn't be this hard. Browse 1,000+ local guys, RSVP to guys-only events, and build your Top 8.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23003399'/%3E%3Ccircle cx='12' cy='11' r='4' fill='%23ffffff'/%3E%3Cpath d='M5 25c0-4 3-7 7-7s7 3 7 7' fill='%23ffffff'/%3E%3Ccircle cx='22' cy='12' r='3.2' fill='%23ffcc66'/%3E%3Cpath d='M16.5 25c0-3.2 2.4-5.5 5.5-5.5s5.5 2.3 5.5 5.5' fill='%23ffcc66'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css?v=11">
+</head>
+<body>
+  <div id="page-wrap">
+    <!-- Classic 2006 MySpace Top Header -->
+    <header id="ms-header">
+      <div class="ms-header-top">
+        <div class="ms-brand">
+          <a href="#home" class="ms-logo" title="FindGuys.online — Strictly Platonic (Probably)">
+            <span class="ms-logo-icons" aria-hidden="true">
+              <svg width="28" height="22" viewBox="0 0 36 28" fill="none">
+                <circle cx="11" cy="8" r="5" fill="#ffffff"/>
+                <path d="M2 26c0-5.5 4-9.5 9-9.5s9 4 9 9.5" fill="#ffffff"/>
+                <circle cx="25" cy="9.5" r="4.2" fill="#99CCFF"/>
+                <path d="M17.5 26c0-4.5 3.3-7.8 7.5-7.8s7.5 3.3 7.5 7.8" fill="#99CCFF"/>
+              </svg>
+            </span>
+            <span class="ms-logo-text">FindGuys<span class="ms-logo-dot">.online</span></span>
+            <span class="ms-logo-sub">a place for guys</span>
+          </a>
+        </div>
+
+        <div class="ms-header-search">
+          <form id="global-search-form" autocomplete="off">
+            <label for="global-search-input" class="sr-only">Search Guys</label>
+            <span class="search-radio-group">
+              <label><input type="radio" name="searchScope" value="guys" checked> Guys</label>
+              <label><input type="radio" name="searchScope" value="events"> Events</label>
+            </span>
+            <input type="text" id="global-search-input" placeholder="Search guys, cities, rubs..." />
+            <button type="submit" class="ms-btn-small">Find</button>
+          </form>
+        </div>
+
+        <div class="ms-header-util" id="header-user-util">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <!-- Classic Secondary Blue Navigation Bar -->
+      <nav id="ms-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="#home" data-route="home">Home</a></li>
+          <li class="sep">|</li>
+          <li><a href="#browse" data-route="browse">Browse Guys</a></li>
+          <li class="sep">|</li>
+          <li><a href="#events" data-route="events">Events</a></li>
+          <li class="sep">|</li>
+          <li><a href="#bulletins" data-route="bulletins">Bulletins</a></li>
+          <li class="sep">|</li>
+          <li><a href="#messages" data-route="messages">Mail <span id="nav-unread-badge" class="unread-badge hidden">0</span></a></li>
+          <li class="sep">|</li>
+          <li><a href="#random" id="nav-random-guy">Random Guy</a></li>
+          <li class="sep">|</li>
+          <li><a href="#create" data-route="create" id="nav-profile-action">Create Profile</a></li>
+          <li class="sep">|</li>
+          <li><a href="#profile/0" data-route="founder">Meet Dave</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Announcement Ticker / Sub-bar -->
+    <div id="ms-subbar">
+      <span class="subbar-left">
+        <strong>FindGuys.online</strong> — Making adult male friends shouldn't be this hard. Let's get together and work it out.
+      </span>
+      <span class="subbar-right" id="subbar-online-count">
+        <span class="online-dot"></span> 287 Guys Online Now!
+      </span>
+    </div>
+
+    <!-- Main Dynamic View Root -->
+    <main id="app-root" tabindex="-1">
+      <div class="loading-box">Loading 1,001 local guys...</div>
+    </main>
+
+    <!-- Classic 2006 Footer -->
+    <footer id="ms-footer">
+      <div class="footer-links">
+        <a href="#home">About</a> |
+        <a href="#events">Guys-Only Events</a> |
+        <a href="#browse">Browse All 1,000+ Guys</a> |
+        <a href="#bulletins">Bulletin Board</a> |
+        <a href="#create">Create/Edit Profile</a> |
+        <a href="#profile/0">Contact Dave</a> |
+        <a href="#" id="footer-faq-link">Is This A Gay Site? (FAQ)</a> |
+        <a href="#" id="footer-reset-link">Clear Account</a>
+      </div>
+      <div class="footer-copy">
+        &copy;2006&ndash;2026 FindGuys.online, LLC. Strictly Platonic Male Camaraderie Network. Nothing Weird.
+      </div>
+    </footer>
+  </div>
+
+  <!-- Retro Modal Container (for IM, Send Message, FAQ, Photo Picker, etc.) -->
+  <div id="ms-modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="ms-modal">
+      <div class="ms-modal-header">
+        <span id="ms-modal-title">FindGuys.online</span>
+        <button type="button" id="ms-modal-close" class="ms-modal-close" aria-label="Close">X</button>
+      </div>
+      <div id="ms-modal-body" class="ms-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="ms-toast" class="ms-toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="data.js?v=11"></script>
+  <script src="generator.js?v=11"></script>
+  <script src="storage.js?v=11"></script>
+  <script src="audio.js?v=11"></script>
+  <script src="app.js?v=11"></script>
+</body>
+</html>
