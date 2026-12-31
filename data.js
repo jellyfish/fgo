@@ -247,173 +247,8 @@ window.FG_DATA = (function () {
     "emo", "gold", "camo", "matrix"
   ];
 
-  const SONGS = [
-    {
-      title: "Playing With the Boys",
-      artist: "Kenny Loggins",
-      tags: ["gym", "recleague", "dad"],
-      trackId: 387193994,
-      previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/f0/21/d5f021ac-5a98-c33d-7a9b-c10508001de9/mzaf_8636439497235260634.plus.aac.p.m4a"
-    },
-    {
-      title: "Higher",
-      artist: "Creed",
-      tags: ["gym", "diy", "lan", "bbq"],
-      trackId: 1440718218,
-      previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/d3/ca/d9d3caa3-f5f9-d0ef-e1b7-686dfd994ca6/mzaf_10042068586970625979.plus.aac.p.m4a"
-    },
-    {
-      title: "Photograph",
-      artist: "Nickelback",
-      tags: ["gym", "recleague", "diy", "emo", "dad"],
-      caFavorite: true,
-      trackId: 214403497,
-      previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/15/c3/a215c3ca-44d9-ba87-667d-29d647f5614a/mzaf_2399523904982957992.plus.aac.p.m4a"
-    },
-    {
-      title: "In the Air Tonight",
-      artist: "Phil Collins",
-      tags: ["sauna", "dad", "craftbrew", "cabin"],
-      trackId: 1076779225,
-      previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/dc/e5/87dce590-ff0c-3194-dfc1-1bc9b3aa1fe5/mzaf_1137975488766871124.plus.aac.p.m4a"
-    },
-    {
-      title: "You Make My Dreams (Come True)",
-      artist: "Hall & Oates",
-      tags: ["dad", "sauna", "craftbrew"],
-      trackId: 217764773,
-      previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/da/7d/1fda7dcb-54e7-eb3f-163d-808268d31936/mzaf_13167820473751136494.plus.aac.p.m4a"
-    },
-    {
-      title: "Hands Down",
-      artist: "Dashboard Confessional",
-      tags: ["emo"],
-      trackId: 1458487153,
-      previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/3e/78/b73e78ac-32b8-b6be-2241-2638ea1471ac/mzaf_14741651699747379462.plus.aac.p.m4a"
-    },
-    {
-      title: "Careless Whisper (Strictly Platonic Sax)",
-      artist: "George Michael",
-      tags: ["sauna", "dad", "emo"],
-      trackId: 429945616,
-      previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/bb/d8/7cbbd80c-29a1-6142-d0f3-de33e8569a0e/mzaf_12978360432335063808.plus.aac.p.m4a"
-    },
-    {
-      title: "Eye of the Tiger",
-      artist: "Survivor",
-      tags: ["gym", "recleague"],
-      trackId: 254685026,
-      previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/fa/9e/fefa9edd-c023-4d1c-1012-08bfb0ec69e6/mzaf_4651653238471209843.plus.aac.p.m4a"
-    },
-    {
-      title: "Even Flow",
-      artist: "Pearl Jam",
-      tags: ["bbq", "cabin", "diy", "craftbrew"],
-      trackId: 1440902613,
-      previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/11/83/a511835b-0eb2-b9cc-3b20-a86a682b6d38/mzaf_15936179498334743320.plus.aac.p.m4a"
-    },
-    {
-      title: "Kryptonite",
-      artist: "3 Doors Down",
-      tags: ["gym", "recleague", "emo", "lan"],
-      trackId: 1440664900,
-      previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/12/d7/4c12d750-14f9-6ebd-a4da-a79bc8b83e41/mzaf_17986687241844066254.plus.aac.p.m4a"
-    },
-    {
-      title: "Macho Man (Irony-Free Workout)",
-      artist: "Village People",
-      tags: ["gym", "recleague"],
-      trackId: 1440825642,
-      previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/cb/18/55cb181b-b285-42c6-275f-751ade530236/mzaf_1928647152584255892.plus.aac.p.m4a"
-    },
-    {
-      title: "Hold the Line",
-      artist: "Toto",
-      tags: ["bbq", "dad", "diy"],
-      trackId: 198227598,
-      previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/06/ac/7106acdf-fb4c-d5d1-0d14-8f55cc774693/mzaf_10584998606139439194.plus.aac.p.m4a"
-    },
-    {
-      title: "Ocean Avenue",
-      artist: "Yellowcard",
-      tags: ["emo", "lan"],
-      trackId: 725822641,
-      previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/e7/68/10e76877-174d-7a42-b002-148824891b2f/mzaf_8791734343275536748.plus.aac.p.m4a"
-    },
-    {
-      title: "The Boys Are Back In Town",
-      artist: "Thin Lizzy",
-      tags: ["bbq", "cabin", "recleague", "diy"],
-      trackId: 1443910472,
-      previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/47/4c/8d474c08-c704-d516-8b99-6ceecbe4210c/mzaf_6924385419152565098.plus.aac.p.m4a"
-    },
-    {
-      title: "Take My Breath Away (Top Gun Night)",
-      artist: "Berlin",
-      tags: ["sauna", "dad"],
-      trackId: 387194076,
-      previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/74/fb/fb74fb0b-83f3-186a-4833-e0ebdb86cf10/mzaf_6965137412837280913.plus.aac.p.m4a"
-    },
-    {
-      title: "Pony (Wait How Do I Change My Song)",
-      artist: "Ginuwine",
-      tags: ["sauna", "lan", "gym"],
-      trackId: 157465470,
-      previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/ba/a4/ecbaa46d-f4b4-f42f-1a73-ddd6940fe70b/mzaf_11029564969896829872.plus.aac.p.m4a"
-    },
-    {
-      title: "My Sacrifice",
-      artist: "Creed",
-      tags: ["gym", "emo", "bbq"],
-      trackId: 1440718451,
-      previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/5c/2e/345c2e6b-5ab0-3c0e-449f-2a296723da8c/mzaf_5684862931746199219.plus.aac.p.m4a"
-    },
-    {
-      title: "Africa",
-      artist: "Toto",
-      tags: ["dad", "sauna", "bbq", "craftbrew"],
-      trackId: 185717604,
-      previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/3d/07/bb3d07a3-b3af-2c99-5c9f-eb72796268c2/mzaf_11871467005041854011.plus.aac.p.m4a"
-    },
-    {
-      title: "Sugar, We're Goin Down",
-      artist: "Fall Out Boy",
-      tags: ["emo", "lan"],
-      trackId: 1440725537,
-      previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/e6/b6/9de6b67b-d217-283a-d9a0-9e6931b00a90/mzaf_11290436556256391965.plus.aac.p.m4a"
-    },
-    {
-      title: "Danger Zone",
-      artist: "Kenny Loggins",
-      tags: ["gym", "recleague", "lan"],
-      trackId: 387193955,
-      previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/c8/19/8dc81935-5620-0b29-3f4c-acc3f6479796/mzaf_14998514993249023640.plus.aac.p.m4a"
-    },
-    {
-      title: "Ahead By a Century",
-      artist: "The Tragically Hip",
-      tags: ["cabin", "bbq", "craftbrew", "dad"],
-      caFavorite: true,
-      trackId: 1440856305,
-      previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/cd/55/fdcd557d-3014-a903-5a0d-9dcb5848bfcb/mzaf_15238906336211374596.plus.aac.p.m4a"
-    },
-    {
-      title: "Summer Of '69",
-      artist: "Bryan Adams",
-      tags: ["bbq", "cabin", "dad", "diy", "recleague"],
-      caFavorite: true,
-      trackId: 1676125928,
-      previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/d8/b2/fed8b286-6cb7-64b5-14b9-b09f749c12ac/mzaf_5257546778651691518.plus.aac.p.m4a"
-    },
-    {
-      title: "Tom Sawyer",
-      artist: "Rush",
-      tags: ["diy", "lan", "craftbrew", "bbq", "cabin"],
-      caFavorite: true,
-      trackId: 1440656027,
-      previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/ee/57/91ee5792-055c-dc77-8106-8c445f0fe135/mzaf_7108802000031123204.plus.aac.p.m4a"
-    }
-  ];
+  // 194-track catalog (2 clips per artist across all 97 artists), loaded from songs.js
+  const SONGS = window.FG_SONGS || [];
 
   // 10 Deeply Crafted Archetypes for Combinatorial Generation
   const ARCHETYPES = [
@@ -562,7 +397,7 @@ window.FG_DATA = (function () {
         ],
         music: [
           "Steely Dan", "Zac Brown Band", "Lynyrd Skynyrd", "Chris Stapleton", "Classic Rock FM",
-          "Allman Brothers", "CCR", "Tom Petty", "Eagles", "Eric Church"
+          "Allman Brothers", "Creedence Clearwater Revival", "Tom Petty", "Eagles", "Eric Church"
         ],
         movies: [
           "Chef", "Goodfellas (the garlic scene)", "Tombstone", "Smokey and the Bandit",
@@ -965,7 +800,7 @@ window.FG_DATA = (function () {
           "sanding hardwood", "organizing pegboards", "holding a flashlight steady", "pouring concrete"
         ],
         music: [
-          "Bob Seger", "Tom Petty", "CCR", "Johnny Cash", "Garage Classic Rock",
+          "Bob Seger", "Tom Petty", "Creedence Clearwater Revival", "Johnny Cash", "Garage Classic Rock",
           "ZZ Top", "Stevie Ray Vaughan", "Lynyrd Skynyrd", "The Rolling Stones", "Bruce Springsteen"
         ],
         movies: [

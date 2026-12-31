@@ -325,15 +325,19 @@ window.FG_GEN = (function () {
       let whoIdLikeToMeet = pick(rng, arch.meetLines);
       let smokeDrink = pick(rng, D.SMOKE_DRINK);
 
-      // Pick a profile song matching this guy's archetype (and Canadian flavor)
-      const matchedSongs = D.SONGS.filter((s) => !s.tags || s.tags.includes(arch.key));
+      // Pick a profile song shuffled across all 194 tracks matching this guy's archetype & country
+      const matchedSongs = D.SONGS.filter((s) => {
+        if (s.tags && !s.tags.includes(arch.key)) return false;
+        if (!isCanadian && s.caFavorite) return false;
+        return true;
+      });
       const songPool = matchedSongs.length ? matchedSongs : D.SONGS;
       let song;
-      if (isCanadian && rng() < 0.35) {
+      if (isCanadian && rng() < 0.25) {
         const caMatched = songPool.filter((s) => s.caFavorite);
-        song = caMatched.length ? pick(rng, caMatched) : pick(rng, songPool);
+        song = caMatched.length ? caMatched[(id * 17 + Math.floor(rng() * caMatched.length)) % caMatched.length] : pick(rng, songPool);
       } else {
-        song = pick(rng, songPool);
+        song = songPool[(id * 29 + Math.floor(rng() * songPool.length)) % songPool.length];
       }
 
       // Rare Easter-egg glaze roll (~2% of BBQ guys only -> ~2 guys out of 1,000)
